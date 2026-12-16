@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="game.js" defer></script>
+    <link rel="stylesheet" href="game.css">
+    <title>Spellbound Trail</title>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Spellbound Trail logo">
+        <h1>Spellbound Trail</h1>
+    </header>
+    <main>
+        <div id="startscreen">
+            <div id="instruction">
+                <h2>Instructions</h2>
+                <p id="clickawayin">Welcome to Spellbound Trail! Your journey through
+    an enchanted wilderness is full of unexpected
+    encounters. Choose your character, make decisions,
+    and try to survive the journey.
+
+    Your choices will affect your health and gold.
+    Choose wisely!</p>
+            <p>We Reserve the Right to use all Utah name spelling.
+        </p>
+        <p>All art done by programmer. No AI art we die like Boromir (Lord of the rings)</p>
+                    <button id="done">Done!</button>
+            </div>
+        </div>
+        <div id="gamescreen">
+            <div id="characterselection">
+                <h2>Select your character</h2>
+                <div id="both">
+
+                    <div id="girl">
+                        <img src="images/KaeLeigh.png" alt="Girl character" class="characterimage">
+                        <h3>KaeLeigh</h3>  
+                        <button id="selectgirl">Select Character</button> 
+                    </div>
+                    <div id="boy">
+                        <img src="images/Braendon.png" alt="Boy character" class="characterimage">
+                        <h3>Braendon</h3>
+                        <button id="selectboy">Select Character</button> 
+                    </div>
+                </div>
+            </div>
+            <div id="playerstatus" aria-label="Player status">
+                <p id="health">Health:100</p>
+                <p id="gold">Gold:40</p>
+            </div>
+            <div id="journeyarea">
+                <!-- Idk how to make the scrolling background or the walking character-->
+                 <img src="images/Kayliegh.png" alt="Chosen character" id="playerimage">
+                 
+            </div>
+    
+            <div id="encounter" aria-live="polite">
+                <div id="edescription">
+                    <p id="ep"></p>
+                </div>
+                <div id="choicearea">
+
+                </div>
+            </div>
+        </div>
+        <div id="endingscreen">
+            <p id="endingstory">story ending</p>
+            <p id="endstats">end stats</p>
+            <button id="restart">Restart</button>
+        </div>        
+
+
+    </main>
+    <footer>
+        <p>Stephanie Monfredi Spellbound Trail &copy; | All rights reserved</p>
+    </footer>
+    
+</body>
+</html>

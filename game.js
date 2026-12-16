@@ -36,13 +36,13 @@ const characters = [
         name: "Kayleigh",
         health: 100,
         gold: 40,
-        image: "images/KaeLeigh.png"
+        image: "images/kaeleigh.png"
     },
     {
         name: "Brandon",
         health: 100,
         gold: 40,
-        image: "images/Braendon.png"
+        image: "images/braendon.png"
     }
 ];
 

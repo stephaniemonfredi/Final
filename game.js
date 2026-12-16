@@ -46,6 +46,7 @@ const characters = [
     }
 ];
 
+
 let currentPlayer = null;
 let currentSceneId = "forest";
 
